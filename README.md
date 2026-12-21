@@ -18,21 +18,12 @@ robots.txt, sitemap.xml SEO básico
 
 Animaciones: GSAP (títulos palabra por palabra, apariciones al hacer scroll, conversación animada del hero, parallax) y Lenis (scroll suave). Si el visitante tiene activado «reducir movimiento» en su sistema, las animaciones se desactivan y el contenido se muestra directo.
 
-## 1. Antes de publicar: reemplazá 1 valor
+## 1. Datos configurados
 
-El dominio (`fluxia.com.ar`) y el email de contacto (`contacto@fluxia.com.ar`) ya están configurados.
-
-Buscá y reemplazá en **todos los archivos** (en VS Code: `Ctrl+Shift+H`):
-
-| Buscar               | Reemplazar por                                   | Ejemplo            |
-|----------------------|--------------------------------------------------|--------------------|
-| `NUMERO_A_COMPLETAR`  | Número de WhatsApp en formato internacional, solo dígitos | `5493510000000` |
-
-Verificá que no quede ninguna coincidencia antes de subir:
-
-```bash
-grep -rn "A_COMPLETAR" .
-```
+- Dominio: `fluxia.com.ar`
+- Email: `contacto@fluxia.com.ar`
+- WhatsApp: `+54 9 351 293-0507` (enlace `https://wa.me/5493512930507`)
+- Titular fiscal (footer y páginas legales): HASCHISCH GALA · CUIT 23-43812428-4 · Lote 3 Mza 59, Barrio Cinco Lomas, La Calera, 5151, Córdoba, Argentina
 
 ## 2. Formulario de contacto (opcional)
 
