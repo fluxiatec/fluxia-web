@@ -1082,3 +1082,5 @@ main { display: block; }
   .team-photo { max-width: 600px; }
   .team-photo img { aspect-ratio: 5 / 5; object-position: center 70%; }
 }
+
+address.legal-block { font-style: normal; display: block; }
